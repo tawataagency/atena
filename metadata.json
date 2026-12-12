@@ -1,0 +1,8 @@
+{
+  "name": "آتنا جولری",
+  "description": "پیش‌نمایش فروشگاه اینترنتی آتنا جولری— طراحی، ساخت و عرضه انواع طلا و جواهرات",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

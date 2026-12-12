@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EC"/>
+  <ellipse cx="200" cy="306" rx="92" ry="18" fill="#E3DAC8"/>
+  <defs>
+    <linearGradient id="goldBand" x1="120" y1="110" x2="280" y2="285" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F2D479"/>
+      <stop offset="45%" stop-color="#D4A73E"/>
+      <stop offset="100%" stop-color="#9A7120"/>
+    </linearGradient>
+    <linearGradient id="goldFace" x1="155" y1="95" x2="245" y2="165" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#FAEAAC"/>
+      <stop offset="55%" stop-color="#DFB44D"/>
+      <stop offset="100%" stop-color="#AD8126"/>
+    </linearGradient>
+  </defs>
+  <path d="M116 208C116 154 152 114 200 114C248 114 284 154 284 208C284 260 247 298 200 298C153 298 116 260 116 208Z" stroke="url(#goldBand)" stroke-width="26"/>
+  <path d="M133 208C133 164 162 132 200 132C238 132 267 164 267 208C267 250 237 280 200 280C163 280 133 250 133 208Z" stroke="#FFF6D6" stroke-opacity="0.45" stroke-width="3"/>
+  <ellipse cx="200" cy="126" rx="46" ry="26" fill="url(#goldFace)" stroke="#A77A22" stroke-width="3"/>
+  <ellipse cx="200" cy="126" rx="33" ry="16" fill="#E8C25E" stroke="#FFF4C8" stroke-opacity="0.6" stroke-width="2"/>
+  <path d="M188 124C194 118 206 118 212 124C206 131 194 131 188 124Z" fill="#FFF7D6" fill-opacity="0.65"/>
+</svg>

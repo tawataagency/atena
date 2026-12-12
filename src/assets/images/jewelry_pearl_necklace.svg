@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" fill="none">
+  <rect width="400" height="400" rx="32" fill="#F6F3EC"/>
+  <ellipse cx="200" cy="310" rx="84" ry="15" fill="#E3DAC8"/>
+  <defs>
+    <linearGradient id="chainGold" x1="110" y1="60" x2="290" y2="230" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#F3D67B"/>
+      <stop offset="50%" stop-color="#CFA036"/>
+      <stop offset="100%" stop-color="#9A6E1C"/>
+    </linearGradient>
+    <radialGradient id="pearlGrad" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(188 232) rotate(48) scale(48)">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="55%" stop-color="#F7F3EA"/>
+      <stop offset="100%" stop-color="#D8CFC0"/>
+    </radialGradient>
+  </defs>
+  <path d="M110 70C122 158 160 202 200 206C240 202 278 158 290 70" stroke="url(#chainGold)" stroke-width="5" stroke-linecap="round" stroke-dasharray="2 7"/>
+  <path d="M110 70C122 158 160 202 200 206C240 202 278 158 290 70" stroke="url(#chainGold)" stroke-width="2.5" stroke-linecap="round"/>
+  <rect x="193" y="196" width="14" height="22" rx="7" fill="url(#chainGold)" stroke="#9A6E1C" stroke-width="2"/>
+  <path d="M172 246C170 225 184 214 202 214C222 214 233 230 230 250C227 270 212 282 195 279C178 276 174 264 172 246Z" fill="url(#pearlGrad)" stroke="#D4C9B8" stroke-width="2"/>
+  <ellipse cx="190" cy="233" rx="8" ry="5" transform="rotate(-24 190 233)" fill="#FFFFFF" fill-opacity="0.85"/>
+</svg>
